@@ -18,7 +18,7 @@ This project involves building custom Linux distributions using Buildroot, integ
 
 ## Block Diagram
 
-![image](https://user-images.githubusercontent.com/111919475/235590417-9b984df5-4528-4f79-ab70-d522d0eab1a1.png)
+![image](https://user-images.githubusercontent.com/111919475/235593186-7e0b5479-008d-4f63-b5b7-93422c4e26d3.png)
 
 
 # Target Build System
