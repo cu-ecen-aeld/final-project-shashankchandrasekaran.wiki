@@ -14,7 +14,7 @@ The video covers the following:
 
 # Challenges
 My most difficult challenges when implementing this project were:
-* Enabling the Wifi in the Raspberry Pi. The Pi was not assigned IP address on bootup. After going through the kernel messages on startup, the root cause was found and the issue was resolved by manually loading the Wifi module on bootup using modprobe in the init script.
+* Enabling the Wifi in the Raspberry Pi. The Pi was not assigned IP address on startup. After going through the kernel messages on startup, the root cause was found and the issue was resolved by manually loading the Wifi module on bootup using modprobe in the init script.
 * The socket client was continuing to read from socket even after server had transferred a complete image. Due to this, the program was not proceeding. This was rectified by first sending image size from server and at the client side, stop receiving from socket once the bytes received matches the image size. 
 * Debugging the reason of face recognition python code not running even when all the packages were installed in buildroot. Somehow, the cv2 (open cv) package was not recognized by the python code. The issue was resolved by creating the repo from scratch and first ensuring cv2 in python was imported successfully and then install the other packages incrementally.
 
