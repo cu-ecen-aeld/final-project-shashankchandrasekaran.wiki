@@ -74,5 +74,5 @@ Application code will be hosted in in a repository at https://github.com/cu-ecen
 The project schedule can be found [here](https://github.com/users/shashankchandrasekaran/projects/2)
 
 # Student Video Demos
-[Shashank Chandrasekaran](https://drive.google.com/file/d/1J6DyzAD-wd0W3bV1mNTm8N9f04m3J15t/view?usp=share_link)
-[Harsh Beriwal](https://drive.google.com/file/d/1Df_73t03bs5l9HlkmCe_-n1CWjwNvkNl/view)
+* [Shashank Chandrasekaran](https://drive.google.com/file/d/1J6DyzAD-wd0W3bV1mNTm8N9f04m3J15t/view?usp=share_link)
+* [Harsh Beriwal](https://drive.google.com/file/d/1Df_73t03bs5l9HlkmCe_-n1CWjwNvkNl/view)
