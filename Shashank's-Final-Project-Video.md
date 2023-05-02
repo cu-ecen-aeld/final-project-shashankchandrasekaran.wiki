@@ -2,7 +2,7 @@
 This page provides an overview of Shashank Chandrasekaran's contribution to the AESD Final Project: **PiSecure - A smart Home Security System**
 
 # Video Outline
-<TODO: insert link to video>
+The demo video can be found [here](https://drive.google.com/file/d/1J6DyzAD-wd0W3bV1mNTm8N9f04m3J15t/view?usp=share_link)
 
 The video covers the following:
 * Project Overview
