@@ -18,7 +18,7 @@ This project involves building custom Linux distributions using Buildroot, integ
 
 ## Block Diagram
 
-![BLE Client Discovery State Machine  - Page 1 (1)](https://user-images.githubusercontent.com/111919475/235590246-c0d487de-aaf6-478d-89c1-4d0e9bd420de.png)
+![image](https://user-images.githubusercontent.com/111919475/235590417-9b984df5-4528-4f79-ab70-d522d0eab1a1.png)
 
 
 # Target Build System
